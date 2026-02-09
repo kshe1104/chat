@@ -35,3 +35,29 @@ out/
 
 ### VS Code ###
 .vscode/
+
+# Spring Boot
+*.jar
+*.war
+spring-boot-application*.jar
+spring-boot-application*.war
+spring-output*.jar
+spring-config-prometheus.yml
+spring-profile*.jar
+spring-profile*.war
+
+# Logs
+*.log
+logs/
+log/
+lombok.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.bak
+*.swp
+*~
